@@ -1,12 +1,12 @@
 # Galib Baba
-I maintain a few small libraries for working with CSV and time series data.
+I maintain a few small libraries for working with file sharing & data management.
 
 ## Projects
 
 | Project | What it does |
 |---|---|
-| [fastcsv](https://github.com/you/fastcsv) | Streaming CSV parser, zero deps |
-| [tsbucket](https://github.com/you/tsbucket) | Downsample time series in the browser |
+| [fastcsv](https://github.com/cd-galib/WinCON) | Sharing file without server interfarence |
+| [tsbucket](https://github.com/cd-galib/Phino) | Host file on cross platform  |
 
 ## Contributing
 
