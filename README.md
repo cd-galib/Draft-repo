@@ -1,17 +1,13 @@
-## Hi there 👋
+# Galib Baba
+I maintain a few small libraries for working with CSV and time series data.
 
-<!--
-**cd-galib/cd-galib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+| Project | What it does |
+|---|---|
+| [fastcsv](https://github.com/you/fastcsv) | Streaming CSV parser, zero deps |
+| [tsbucket](https://github.com/you/tsbucket) | Downsample time series in the browser |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-hi, hlw
+## Contributing
+
+Issues and PRs welcome. Start with anything labelled `good first issue`.
